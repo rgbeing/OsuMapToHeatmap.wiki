@@ -15,7 +15,7 @@ e.g.) Ocelot - TSUBAKI (Hollow Wings) \[EX EX\]
 로 구할 수 있습니다.  
 이 때, 슬라이더의 실제 끝 점을 x라고 하면, 
 
-![b](http://chart.apis.google.com/chart?cht=tx&chl=x%20%3D%20p%20%2B%20rq)  
+![b](http://chart.apis.google.com/chart?cht=tx&chl=x%20%3D%20p%20%2B%20r%7C%7Cq-p%7C%7C)  
 입니다.
 
 ## In case of old maps
